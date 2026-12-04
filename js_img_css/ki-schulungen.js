@@ -28,7 +28,7 @@
       if (!el.hasAttribute("data-de")) el.setAttribute("data-de", el.innerHTML);
       el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-de");
     });
-    ["placeholder", "aria-label", "alt", "content"].forEach(function (attr) {
+    ["placeholder", "aria-label", "alt", "content", "href"].forEach(function (attr) {
       document.querySelectorAll("[data-en-" + attr + "]").forEach(function (el) { setzeAttr(el, attr, "data-en-" + attr); });
     });
     document.querySelectorAll(".sprache button").forEach(function (b) {
