@@ -120,7 +120,7 @@ p { margin: 0 0 1em; }
 .schritt-liste { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--linie); padding-top: 12px; }
 .schritt-liste li { position: relative; padding-left: 24px; font-size: .93rem; margin: 4px 0; }
 .schritt-liste li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 6px; border-left: 2px solid var(--ok); border-bottom: 2px solid var(--ok); transform: rotate(-45deg); }
-.ablauf-cta { margin-top: 28px; }
+.ablauf-cta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .studien-titel { margin: 40px 0 0; font-size: 1.15rem; color: var(--text); }
 .studien { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 18px; }
 @media (max-width: 1000px) { .studien { grid-template-columns: repeat(2, 1fr); } }
